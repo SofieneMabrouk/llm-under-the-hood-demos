@@ -1,0 +1,19 @@
+{
+  "name": "llm-under-the-hood-demos",
+  "version": "1.0.0",
+  "description": "Live coding demos for the 'Under the Hood: How LLMs Actually Work' knowledge sharing session",
+  "type": "module",
+  "scripts": {
+    "ex": "tsx watch --env-file=.env --clear-screen"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.30",
+    "ai": "^6.0.97",
+    "js-tiktoken": "^1.0.21"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@10.10.0"
+}
